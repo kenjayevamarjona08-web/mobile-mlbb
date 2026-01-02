@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background: #f4f4f4;
+    color: #333;
+}
+
+
+.header {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+
+.navbar {
+    background: #111827;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background: #374151;
+}
+
+
+.section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.section p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+
+.dark {
+    background: #1f2933;
+    color: white;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    color: #000;
+    width: 280px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.card:hover{
+    transform: scaleX(1);
+    box-shadow: rgb(255, 0, 0);
+    
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.roles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.role {
+    background: #374151;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+
+.modes {
+    max-width: 400px;
+    margin: auto;
+}
+
+.modes li {
+    padding: 10px;
+    border-bottom: 1px solid #555;
+}
+
+
+.footer {
+    background: #020617;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .roles {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+}
